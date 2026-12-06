@@ -1,3 +1,5 @@
-Example wiki for memos using [docsify](https://github.com/docsifyjs/docsify/)
+# Memos Test Wiki
 
-[GitHub pages link](https://m-gschwandtner.github.io/memos-test-wiki/#/)
+Example wiki for memos using [docsify](https://github.com/docsifyjs/docsify/).
+
+Live at <https://dontwatchmecode.github.io/memos-test-wiki/#/>.

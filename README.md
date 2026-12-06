@@ -2,4 +2,4 @@
 
 Example wiki for memos using [docsify](https://github.com/docsifyjs/docsify/).
 
-Live at <https://dontwatchmecode.github.io/memos-test-wiki/#/>.
+To preview the wiki, serve `docs/` with a static web server.

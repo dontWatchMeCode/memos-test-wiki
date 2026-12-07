@@ -9,3 +9,7 @@ python3 -m http.server --bind 127.0.0.1 --directory docs 8080
 ```
 
 Open <http://127.0.0.1:8080/>.
+
+## License
+
+Public domain under the [Unlicense](LICENSE).

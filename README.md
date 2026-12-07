@@ -12,4 +12,4 @@ Open <http://127.0.0.1:8080/>.
 
 ## License
 
-Public domain under the [Unlicense](LICENSE).
+MIT, see [LICENSE](LICENSE). The pages in `docs/` are copied from the [memos](https://github.com/usememos/memos) docs (MIT, © 2022 Memos).
